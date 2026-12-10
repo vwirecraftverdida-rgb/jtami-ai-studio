@@ -1,2 +1,0 @@
-# jtami-ai-studio
-AN APP YOU CAN USED TO MAKE AI VIDEOS FROM YOUR IDEAS 💡
